@@ -1,0 +1,6 @@
+city,actual_total_cm,last_4_weeks_cm_per_order,charge_everyone_fee_cm,two_stores_same_demand_cm,close_at_2am_if_cost_halves_cm,close_at_2am_if_cost_fixed_cm
+Bengaluru,-17815.72,-4.28,75430.2,239784.28,99027.17,-158572.83
+Gurugram,-265379.95,-52.43,-226502.28,-7779.95,-82488.42,-340088.42
+Hyderabad,-263896.17,-53.79,-210871.1,-6296.17,-79039.3,-336639.3
+Mumbai,-84421.58,-8.87,-6085.75,173178.42,55991.09,-201608.91
+TOTAL,-631513.43,-22.86,-368028.92,398886.57,-6509.46,-1036909.46

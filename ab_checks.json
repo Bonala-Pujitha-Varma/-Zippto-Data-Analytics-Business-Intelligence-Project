@@ -1,0 +1,16 @@
+{
+ "users_free": 21098,
+ "users_control": 20902,
+ "sample_ratio_p": 0.33887923920748797,
+ "city_balance_p": 0.4924894781041237,
+ "novelty": {
+  "free_delivery": -0.03654374822258034,
+  "control": 0.007846139125442542,
+  "difference": -0.04438988734802288,
+  "diff_ci_low": -0.055788769677144245,
+  "diff_ci_high": -0.03299100501890151,
+  "p_value": 2.347921843834108e-14
+ },
+ "backtest_mape": 4.6136033139637895,
+ "backtest_coverage": 100.0
+}
