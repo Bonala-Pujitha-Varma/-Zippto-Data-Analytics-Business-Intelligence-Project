@@ -10,7 +10,9 @@ st.set_page_config(page_title="Zippto Night Owl", page_icon="🌙", layout="wide
 
 @st.cache_data
 def load():
-    return pd.read_csv(HERE / "data" / "orders.csv"), pd.read_csv(HERE / "data" / "users.csv")
+    orders = pd.read_csv(HERE / "orders_clean.csv.xz")
+    users = pd.read_csv(HERE / "users.csv")
+    return orders, users
 
 
 d, users = load()
