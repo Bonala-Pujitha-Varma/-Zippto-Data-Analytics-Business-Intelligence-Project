@@ -14,7 +14,7 @@ def load():
 
 
 d, users = load()
-st.write("Available columns:", d.columns.tolist())
+st.write(d.columns.tolist())
 st.title("🌙 Zippto Night Owl dashboard")
 st.caption("Delivered, cleaned orders. Times are IST. Margin = 22% × (GMV − discount) + delivery fee "
            "− rider − packaging − night store cost. Refunds are not deducted from margin.")
